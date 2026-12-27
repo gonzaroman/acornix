@@ -16,7 +16,9 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7f52ff?logo=kotlin&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ## Vibe Code apk download
-<a href="https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk"><b>⬇️ Download the APK (free)</b></a>
+<a href="https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk"><b>⬇️ Download the APK (free)</b></a> · <a href="https://gonzaroman.github.io/acornix/"><b>Website</b></a>
+
+Guides: <a href="https://gonzaroman.github.io/acornix/shortcuts-for-android.html">Shortcuts for Android</a> · <a href="https://gonzaroman.github.io/acornix/create-android-app-with-ai.html">Create an Android app with AI</a> · <a href="https://gonzaroman.github.io/acornix/atajos-para-android.html">Atajos para Android</a>
 
 <br>
 
@@ -45,7 +47,7 @@ No terminal, no server, no account. Everything you create lives on your phone.
 
 ## ⚡ Shortcuts for Android (Atajos para Android)
 
-**Android finally has its own Shortcuts app.** Acornix Shortcuts are like **iPhone Shortcuts for Android**: as simple as Apple's, as powerful as Tasker, and as easy as telling your phone what you want. Tap a shortcut and your phone does several things in a row: turns on Do not disturb, sets the volume, opens Google Maps, flashes the flashlight, reads you the weather, sends a WhatsApp…
+**Android finally has its own Shortcuts app.** Acornix Shortcuts are like **iPhone Shortcuts for Android**: simple to make, powerful when you need it, and as easy as telling your phone what you want. Tap a shortcut and your phone does several things in a row: turns on Do not disturb, sets the volume, opens Google Maps, flashes the flashlight, reads you the weather, sends a WhatsApp…
 
 <p align="center">
 <img src="docs/screenshots/shortcuts-help.jpg" width="260" alt="Shortcuts for Android in Acornix: the built-in tutorial">&nbsp;&nbsp;
@@ -83,7 +85,7 @@ The tutorial has more (cinema mode, "I'm running late", tip calculator, focus ti
 
 **How do I create a shortcut on Android?** Open the **Shortcuts** tab, tap **New shortcut** and either describe it in a sentence or add steps one by one. Tap **Save and try** to test it, then put it on your home screen, in Quick Settings or on an NFC sticker.
 
-**Is it a Tasker or MacroDroid alternative?** Yes. If you found Tasker hard to learn, Acornix lets you describe the automation in your own words and gives you the steps already made, which you can still edit by hand. Triggers cover time of day, Bluetooth, charger, battery, wifi and NFC.
+**Is it hard to automate my phone?** No. You describe the automation in your own words and Acornix gives you the steps already made, which you can still edit by hand. Triggers cover time of day, Bluetooth, charger, battery, wifi and NFC.
 
 **Do I need an AI key?** Only to create shortcuts by describing them. Building them step by step, running them and the automations all work without an AI key and without an account.
 
@@ -91,7 +93,7 @@ The tutorial has more (cinema mode, "I'm running late", tip calculator, focus ti
 
 ### Atajos para Android (en español)
 
-**Acornix trae los Atajos de iPhone a Android.** Crea atajos y automatizaciones describiéndolos con una frase (*"modo dormir: silencio, brillo bajo y alarma a las 7"*) o paso a paso sin IA, como en Atajos de iPhone. Tienen variables, condiciones *Si / Si no*, repeticiones y datos de internet, y se ejecutan solos a una hora, al conectar el Bluetooth del coche, al enchufar el cargador, con poca batería, al conectarte a una wifi o al tocar una pegatina NFC. Puedes lanzarlos desde la pestaña Atajos, su icono en la pantalla de inicio, el widget o los Ajustes rápidos. Es una alternativa gratuita y de código abierto a Tasker y MacroDroid, toda la app está en español y, una vez creados, los atajos funcionan sin clave de IA. [Descarga el APK gratis](https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk).
+**Acornix trae los Atajos de iPhone a Android.** Crea atajos y automatizaciones describiéndolos con una frase (*"modo dormir: silencio, brillo bajo y alarma a las 7"*) o paso a paso sin IA, como en Atajos de iPhone. Tienen variables, condiciones *Si / Si no*, repeticiones y datos de internet, y se ejecutan solos a una hora, al conectar el Bluetooth del coche, al enchufar el cargador, con poca batería, al conectarte a una wifi o al tocar una pegatina NFC. Puedes lanzarlos desde la pestaña Atajos, su icono en la pantalla de inicio, el widget o los Ajustes rápidos. Es gratis y de código abierto, toda la app está en español y, una vez creados, los atajos funcionan sin clave de IA. [Descarga el APK gratis](https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk).
 
 ---
 
