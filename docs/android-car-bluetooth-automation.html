@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android: Run Actions When Car Bluetooth Connects</title>
+<meta name="description" content="Make your Android phone open Maps, turn up the volume and silence notifications when it connects to your car&#x27;s Bluetooth. Free and step by step.">
+<link rel="canonical" href="https://gonzaroman.github.io/acornix/android-car-bluetooth-automation.html">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Acornix">
+<meta property="og:title" content="Android: Run Actions When Car Bluetooth Connects">
+<meta property="og:description" content="Make your Android phone open Maps, turn up the volume and silence notifications when it connects to your car&#x27;s Bluetooth. Free and step by step.">
+<meta property="og:url" content="https://gonzaroman.github.io/acornix/android-car-bluetooth-automation.html">
+<meta property="og:image" content="https://gonzaroman.github.io/acornix/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "How to run actions on Android when your car's Bluetooth connects", "description": "Make your Android phone open Maps, turn up the volume and silence notifications when it connects to your car's Bluetooth. Free and step by step.", "url": "https://gonzaroman.github.io/acornix/android-car-bluetooth-automation.html", "mainEntityOfPage": "https://gonzaroman.github.io/acornix/android-car-bluetooth-automation.html", "inLanguage": "en", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "image": "https://gonzaroman.github.io/acornix/social-preview.png", "author": {"@type": "Organization", "name": "Acornix", "url": "https://gonzaroman.github.io/acornix/"}, "publisher": {"@type": "Organization", "name": "Acornix", "url": "https://gonzaroman.github.io/acornix/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acornix", "item": "https://gonzaroman.github.io/acornix/"}, {"@type": "ListItem", "position": 2, "name": "Run actions when your car's Bluetooth connects", "item": "https://gonzaroman.github.io/acornix/android-car-bluetooth-automation.html"}]}]}</script>
+<style>:root{color-scheme:light dark;--bg:#fffdf8;--ink:#22301f;--soft:#5d6957;--alt:#edf3e4;--line:#d3ddc6;--link:#2e6b45;--btn:#2e6b45;--btnink:#fff;--term:#1a2418;--r:999px;--ir:26px;--hw:800;--track:-.025em;--body:-apple-system,BlinkMacSystemFont,Roboto,"Segoe UI",sans-serif;--head:ui-rounded,"SF Pro Rounded",Nunito,Roboto,var(--body)}
+@media(prefers-color-scheme:dark){:root{--bg:#121a12;--ink:#eff5e9;--soft:#a9b8a2;--alt:#1b271b;--line:#34462f;--link:#8fd3a5;--btn:#8fd3a5;--btnink:#0e1a10;--term:#0a0f0a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--body)}
+.w{width:min(1120px,100% - 48px);margin-inline:auto}a{color:var(--link)}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:var(--track);text-wrap:balance;margin:0}p{margin:0;text-wrap:pretty}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:var(--hw);line-height:1.02}h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:var(--hw)}
+nav{display:flex;align-items:center;gap:24px;padding:18px 0;font-size:16px;position:relative;z-index:2}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
+nav .n{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto}nav .n img{border-radius:8px}
+.lead{font-size:clamp(1.1rem,1.9vw,1.35rem);line-height:1.5;color:var(--soft);max-width:36em;margin:22px 0 28px}
+.b{display:inline-block;padding:13px 24px;border-radius:var(--r);font-weight:650;text-decoration:none;border:2px solid var(--btn)}
+.b.f{background:var(--btn);color:var(--btnink)}.b.f:hover{filter:brightness(1.12)}.b.o{color:var(--ink);border-color:var(--line)}.b.o:hover{border-color:var(--link)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.fine{font-size:15px;color:var(--soft);margin-top:16px}
+section{padding:clamp(52px,8vw,100px) 0}.alt{background:var(--alt)}.big{max-width:19em}.big+p{color:var(--soft);font-size:1.15rem;max-width:38em;margin-top:20px}
+.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row>div{min-width:0}.row p{color:var(--soft);margin-top:14px}
+.row.r{grid-template-columns:7fr 5fr}.row.r>div:first-child{order:2}.row h2{font-size:clamp(1.5rem,2.7vw,2.05rem)}
+.pic img{border-radius:var(--ir);margin-inline:auto}.pic.sh img{box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.18)}.pic.duo{display:flex;gap:18px;justify-content:center}.pic.duo img{width:min(46%,250px);margin:0}
+.pic:not(.duo) img.p{max-width:min(100%,300px)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.tiles h3{font-size:1.2rem}.tiles p{color:var(--soft);margin-top:8px}.tiles a{font-family:var(--head);font-weight:700;font-size:1.2rem;line-height:1.3}
+.steps{list-style:none;counter-reset:s;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.steps li{counter-increment:s;border-top:4px solid var(--link);padding-top:18px}.steps h3{font-size:1.2rem}.steps h3:before{content:counter(s) ". "}.steps p{color:var(--soft);margin-top:8px}
+code,pre{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}p code,li code,dd code{font-size:.88em;background:var(--alt);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}.alt p code,.alt li code{background:var(--bg)}
+pre{background:var(--term);color:#e4e9f2;border-radius:12px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0 0}.after{margin-top:20px;color:var(--soft)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:38px clamp(32px,5vw,72px);margin:38px 0 0}dt{font-weight:700;font-size:1.12rem;line-height:1.3}dd{margin:10px 0 0;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:15px;color:var(--soft)}footer p{margin-bottom:14px}footer .l a{margin-right:22px}.fam{columns:2;gap:40px;list-style:none;padding:0;margin:10px 0 24px}.fam li{margin-bottom:6px;break-inside:avoid}
+article,.end{width:min(720px,100% - 48px);margin-inline:auto}article{padding:clamp(28px,5vw,64px) 0}article h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.08}
+article h2{font-size:clamp(1.35rem,2.6vw,1.7rem);margin-top:48px}article p,article ul,article ol{margin-top:16px}article .lead{margin:20px 0 0}article ol,article ul{padding-left:1.4em}article li{margin-top:8px}article li::marker{color:var(--link);font-weight:700}
+article h3{margin-top:34px;font-size:1.2rem}
+article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(--line),0 14px 40px rgba(0,0,0,.16)}article img.p{max-width:270px}
+.get{background:var(--alt);border-radius:16px;padding:clamp(24px,4vw,36px)}.get h2{font-size:1.45rem}.get>p{color:var(--soft);margin:10px 0 20px}.get .fine{margin:14px 0 0}.more{padding:40px 0 64px}.more h2{font-size:1.25rem}.more ul{padding-left:1.2em}.more li{margin-top:8px}
+.quick{display:flex;align-items:center;gap:16px;margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--alt)}article .quick p{margin:0;flex:1;font-size:16px;line-height:1.45}article .quick img{margin:0;box-shadow:none;border-radius:10px;flex:none}.quick .b{padding:10px 18px;font-size:16px;white-space:nowrap}
+.vid{display:block;position:relative;margin-top:36px;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#000}.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.vid svg{position:absolute;inset:0;margin:auto;width:clamp(64px,9vw,104px);transition:transform .2s}.vid:hover svg{transform:scale(1.07)}
+@media(max-width:560px){.quick{flex-wrap:wrap}.quick .b{width:100%;text-align:center}}
+@media(max-width:760px){.row,.row.r,.tiles,.steps,dl{grid-template-columns:1fr}.row.r>div:first-child{order:0}.fam{columns:1}nav{gap:16px}.b{padding:12px 18px}}
+.hero{background:var(--alt);overflow:hidden}.hero header{padding:clamp(24px,4vw,56px) 0 40px}.hero h1{max-width:11em}.three{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,5vw,70px);align-items:start}
+.three li{max-height:clamp(330px,46vw,520px)}.three p{font-family:var(--head);font-weight:750;font-size:clamp(1rem,2vw,1.45rem);margin-bottom:14px;text-align:center}.three img{border-radius:28px 28px 0 0;margin-inline:auto;width:100%;max-width:300px;box-shadow:0 0 0 7px #22301f}
+.pic img{box-shadow:0 0 0 1px var(--line),0 16px 44px rgba(30,60,30,.16)}.pic img:not(.p){border-radius:14px}
+@media(max-width:760px){.three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding:0 24px}.three li{flex:0 0 66%;scroll-snap-align:center;max-height:430px}}</style>
+</head>
+<body>
+<div class="w"><nav><a class="n" href="./"><img src="icon.png" width="34" height="34" alt="">Acornix</a><a href="https://github.com/gonzaroman/acornix">GitHub</a><a href="./#install">Install</a></nav></div>
+<main><article><h1>How to run actions on Android when your car&#x27;s Bluetooth connects</h1>
+<p class="lead">Your phone connects to the car every time you start it. You can use that moment to open the map, raise the volume and silence notifications, without touching the screen.</p>
+<div class="quick"><img src="icon.png" width="48" height="48" alt=""><p><b>Acornix</b> is a free Android app that makes shortcuts, apps and games. Open source, no account.</p><a class="b f" href="https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk">Download the APK</a></div>
+<h2>Before you start</h2>
+<ul><li>Pair the phone with your car, if you haven't done it yet.</li><li>Install <a href="https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk">Acornix</a>, which is free. You don't need a key or AI for this.</li></ul>
+<h2>Create the driving mode</h2>
+<ol><li>Open <b>Shortcuts</b>, tap <b>New shortcut</b> and choose <b>Step by step</b>.</li><li>Call it “Driving”.</li><li>Add <b>Do not disturb</b> and turn it on.</li><li>Add <b>Set the volume</b> and raise the media volume.</li><li>Add <b>Open in Maps</b> with your destination. If it changes every day, add <b>Ask for a value</b> first and use the answer as the place.</li><li>Tap <b>Save and try</b>.</li></ol>
+<h2>Make it start with the car</h2>
+<ol><li>Long-press the shortcut and choose to automate it.</li><li>Tap <b>Add a trigger</b> and choose <b>A Bluetooth device connects</b>.</li><li>Allow Acornix to see your paired devices, and pick your car.</li></ol>
+<p>It works even with Acornix closed.</p>
+<img class=p src="img/android-shortcut-editor.webp" width="495" height="1100" alt="Steps of a shortcut in Acornix, added one by one" loading="lazy">
+<h2>Undo it when you arrive</h2>
+<p>Make a second shortcut, “Parked”, that turns Do not disturb off and lowers the volume. As its trigger, choose <b>A Bluetooth device disconnects</b> and the same car.</p>
+<h2>It doesn't start?</h2>
+<ul><li><b>Check the background permission.</b> Some brands close apps to save battery. Let Acornix work in the background: the app shows you how on your phone.</li><li><b>Check the device.</b> Some cars show up twice, one for calls and one for music. Try the other one.</li><li><b>Test it by hand.</b> If it works when you tap it but not in the car, the problem is the trigger. If it fails in both cases, it's one of the steps.</li></ul>
+<h2>More automations of this kind</h2>
+<ul><li><b>Your headphones connect:</b> open your music app.</li><li><b>You plug in the charger:</b> Do not disturb and low brightness.</li><li><b>The battery drops below 20:</b> say it out loud and dim the screen.</li><li><b>You join the wifi at work:</b> silent mode.</li></ul>
+<h2>Drive safely</h2>
+<p>Set everything up while parked. That's the whole point: once you're driving, you don't have to touch the phone.</p>
+</article>
+<div class="end"><aside class="get"><h2>Make something with your phone</h2><p>Acornix is free, open source and needs no account.</p><div class="acts"><a class="b f" href="https://github.com/gonzaroman/acornix/releases/latest/download/acornix.apk">Download the APK</a><a class="b o" href="./">See how it works</a></div><p class="fine">Free and open source. Android 8.0 or later. To create with AI you need a key from an AI provider, and some have a free tier.</p></aside>
+<div class="more"><h2>More guides</h2><ul><li><a href="shortcuts-for-android.html">Shortcuts for Android</a></li><li><a href="create-android-app-with-ai.html">How to create an Android app with AI</a></li><li><a href="atajos-para-android.html">Atajos para Android</a></li><li><a href="nfc-tags-android-automation.html">What to do with NFC tags on Android</a></li><li><a href="make-android-game-with-ai.html">How to make a game with AI on your phone</a></li></ul></div></div></main>
+<footer><div class="w"><p class="l"><a href="https://github.com/gonzaroman/acornix">GitHub</a><a href="https://github.com/gonzaroman/acornix/issues">Report a problem</a><a href="https://github.com/gonzaroman/acornix/blob/main/LICENSE">MIT license</a></p>
+<p>More free, open source apps by the same author:</p><ul class="fam"><li><a href="https://gonzaroman.github.io/ConnectAndroidMac/">CableToMac</a>: Connect an Android phone to a Mac</li><li><a href="https://gonzaroman.github.io/magic-middle-click/">Magic Middle Click</a>: Middle click for the Magic Mouse</li><li><a href="https://gonzaroman.github.io/RainDesktop/">RainDesktop</a>: Rain behind your Mac&#x27;s windows</li><li><a href="https://gonzaroman.github.io/superinstall/">SuperInstall</a>: Install any app package on Linux</li><li><a href="https://gonzaroman.github.io/IHMT-MEMORY/">IHMT Memory</a>: Long-term memory for AI coding agents</li></ul><p>Acornix is an independent project, not affiliated with Google. Android is a trademark of Google LLC.</p></div></footer>
+</body>
+</html>
